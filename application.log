@@ -1,0 +1,6 @@
+WARNING:root:CSV row 4 skipped: invalid literal for int() with base 10: 'abc'
+WARNING:root:CSV row 2 skipped: This roll number already exists.
+WARNING:root:CSV row 3 skipped: This roll number already exists.
+WARNING:root:CSV row 4 skipped: invalid literal for int() with base 10: 'abc'
+WARNING:root:CSV row 5 skipped: This roll number already exists.
+WARNING:root:CSV row 6 skipped: This roll number already exists.
